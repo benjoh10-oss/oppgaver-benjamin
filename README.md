@@ -46,3 +46,4 @@ Før innlevering skal du gjennomføre en **peer review** med en medelev. Bruk sj
 - Minst **10 commits** som viser progresjon
 - Bruke en egen dev-branch til utvikling som skal merges til main
 - Alt arbeid skal pushes til GitHub for innlevering
+ hei
