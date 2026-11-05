@@ -7,9 +7,26 @@ body {
 header {
     background-color: #222;
     padding: 20px;
+    dislplay: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
 }
 
 
 section {
     padding: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.hover-text {
+   color:white
+}
+
+hover-text a:hover {
+    color: gray;
 }
