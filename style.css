@@ -111,3 +111,22 @@ nav a {
     margin: 40px auto;
     max-width: 600px;
 }
+
+.kontakt {
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 600px;
+}
+
+.kontakt h2 {
+    margin-bottom: 25px;
+}
+
+.kontakt p {
+    background-color: #1a1a2e;
+    color: #ccc;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
