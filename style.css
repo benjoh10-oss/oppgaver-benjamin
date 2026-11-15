@@ -38,3 +38,45 @@ nav a {
     height: 220px;
     object-fit: cover;
 }
+
+.prosjekter {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.prosjekter h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.prosjekt-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.prosjekt-kort {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 12px;
+    width: auto;
+    border: 1px solid #333;
+    box-sizing: border-box;
+}
+
+.prosjekt-kort h3 {
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+.prosjekt-kort p {
+    color: #ccc;
+    line-height: 1.5;
+}
+ 
+.prosjekt-kort {
+    width: calc(50% - 15px);
+}
