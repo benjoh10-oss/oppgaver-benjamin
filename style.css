@@ -1,0 +1,132 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #222;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+}
+
+
+section {
+    padding: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.start {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+}
+
+.start img {
+    border-radius: 50%;
+    border: 4px solid white;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.prosjekter {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.prosjekter h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.prosjekt-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+/*prosjekt kort laget med hjelp av ai*/
+
+.prosjekt-kort {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    box-sizing: border-box;
+}
+
+.prosjekt-kort img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.prosjekt-kort h3 {
+    margin-bottom: 10px;
+    color: #a78bfa;
+}
+
+.prosjekt-kort p {
+    color: #ccc;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.om-meg {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.om-meg h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.om-meg p {
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.om-meg {
+    background-color: #333;
+    padding: 40px;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 600px;
+}
+
+.kontakt {
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 600px;
+}
+
+.kontakt h2 {
+    margin-bottom: 25px;
+}
+
+.kontakt p {
+    background-color: #1a1a2e;
+    color: #ccc;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
